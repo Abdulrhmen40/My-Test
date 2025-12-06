@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اختبار C++</title>
+  <link rel="stylesheet" href="exam.css">
+</head>
+<body onload="setupExam('cpp')">
+
+<div class="container">
+  <h1>اختبار C++ للمبتدئين</h1>
+  <p class="subtitle">10 أسئلة اختيار من متعدد</p>
+
+  <form>
+
+    <div class="question">
+      <p>1. ما نوع البيانات للأعداد الصحيحة؟</p>
+      <label class="option"><input type="radio" name="q1"> float</label>
+      <label class="option"><input type="radio" name="q1"> string</label>
+      <label class="option"><input type="radio" name="q1"> char</label>
+      <label class="option"><input type="radio" name="q1"> int</label>
+    </div>
+
+    <div class="question">
+      <p>2. ماذا يعني cout؟</p>
+      <label class="option"><input type="radio" name="q2"> دالة إدخال</label>
+      <label class="option"><input type="radio" name="q2"> أداة طباعة على الشاشة</label>
+      <label class="option"><input type="radio" name="q2"> نوع بيانات</label>
+      <label class="option"><input type="radio" name="q2"> مكتبة خارجية</label>
+    </div>
+
+    <div class="question">
+      <p>3. ما ناتج الكود؟<br>int a = 5; a += 3;</p>
+      <label class="option"><input type="radio" name="q3"> 2</label>
+      <label class="option"><input type="radio" name="q3"> 8</label>
+      <label class="option"><input type="radio" name="q3"> 5</label>
+      <label class="option"><input type="radio" name="q3"> 10</label>
+    </div>
+
+    <div class="question">
+      <p>4. أكمل: ______ << "Hello";</p>
+      <label class="option"><input type="radio" name="q4"> print</label>
+      <label class="option"><input type="radio" name="q4"> cout</label>
+      <label class="option"><input type="radio" name="q4"> output</label>
+      <label class="option"><input type="radio" name="q4"> echo</label>
+    </div>
+
+    <div class="question">
+      <p>5. أي مما يلي يستخدم لإنشاء دالة؟</p>
+      <label class="option"><input type="radio" name="q5"> define</label>
+      <label class="option"><input type="radio" name="q5"> method</label>
+      <label class="option"><input type="radio" name="q5"> function</label>
+      <label class="option"><input type="radio" name="q5"> void</label>
+    </div>
+
+    <div class="question">
+      <p>6. ما هو الرمز == ؟</p>
+      <label class="option"><input type="radio" name="q6"> تعيين قيمة</label>
+      <label class="option"><input type="radio" name="q6"> مقارنة بين قيمتين</label>
+      <label class="option"><input type="radio" name="q6"> ضرب</label>
+      <label class="option"><input type="radio" name="q6"> خطأ برمجي</label>
+    </div>
+
+    <div class="question">
+      <p>7. ما نوع المصفوفة في C++ ؟</p>
+      <label class="option"><input type="radio" name="q7"> []</label>
+      <label class="option"><input type="radio" name="q7"> ()</label>
+      <label class="option"><input type="radio" name="q7"> {}</label>
+      <label class="option"><input type="radio" name="q7"> <> </label>
+    </div>
+
+    <div class="question">
+      <p>8. ما ناتج الكود؟<br>for(int i=0;i<3;i++) cout<<i;</p>
+      <label class="option"><input type="radio" name="q8"> 123</label>
+      <label class="option"><input type="radio" name="q8"> 012</label>
+      <label class="option"><input type="radio" name="q8"> 0123</label>
+      <label class="option"><input type="radio" name="q8"> 01</label>
+    </div>
+
+    <div class="question">
+      <p>9. ما هي OOP؟</p>
+      <label class="option"><input type="radio" name="q9"> كتابة أكواد قصيرة</label>
+      <label class="option"><input type="radio" name="q9"> برمجة تعتمد على الدوال</label>
+      <label class="option"><input type="radio" name="q9"> البرمجة كائنية التوجه</label>
+      <label class="option"><input type="radio" name="q9"> إصلاح الأخطاء</label>
+    </div>
+
+    <div class="question">
+      <p>10. ما هو اسم المكتبة المطلوبة للـ cout؟</p>
+      <label class="option"><input type="radio" name="q10"> math.h</label>
+      <label class="option"><input type="radio" name="q10"> stdio.h</label>
+      <label class="option"><input type="radio" name="q10"> iostream</label>
+      <label class="option"><input type="radio" name="q10"> vector</label>
+    </div>
+
+    <button type="button" onclick="finishExam()">إرسال</button>
+
+
+  </form>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>

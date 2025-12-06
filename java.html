@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اختبار Java</title>
+  <link rel="stylesheet" href="exam.css">
+</head>
+<body onload="setupExam('cpp')">
+
+<div class="container">
+  <h1>اختبار Java للمبتدئين</h1>
+  <p class="subtitle">10 أسئلة اختيار من متعدد</p>
+
+  <form>
+
+    <div class="question">
+      <p>1. ما وظيفة الدالة main()؟</p>
+      <label class="option"><input type="radio" name="q1"> نقطة بداية البرنامج</label>
+      <label class="option"><input type="radio" name="q1"> دالة طباعة</label>
+      <label class="option"><input type="radio" name="q1"> متغير ثابت</label>
+      <label class="option"><input type="radio" name="q1"> مكتبة</label>
+    </div>
+
+    <div class="question">
+      <p>2. ما معنى JVM؟</p>
+      <label class="option"><input type="radio" name="q2"> Java Virtual Machine</label>
+      <label class="option"><input type="radio" name="q2"> Java Variable Method</label>
+      <label class="option"><input type="radio" name="q2"> Java Value Memory</label>
+      <label class="option"><input type="radio" name="q2"> Java Version Manager</label>
+    </div>
+
+    <div class="question">
+      <p>3. أكمل الكود لطباعة Hello:</p>
+      <label class="option"><input type="radio" name="q3"> System.out.print("Hello");</label>
+      <label class="option"><input type="radio" name="q3"> print("Hello")</label>
+      <label class="option"><input type="radio" name="q3"> console.log("Hello");</label>
+      <label class="option"><input type="radio" name="q3"> echo "Hello";</label>
+    </div>
+
+    <div class="question">
+      <p>4. ما نوع البيانات للنصوص في Java؟</p>
+      <label class="option"><input type="radio" name="q4"> int</label>
+      <label class="option"><input type="radio" name="q4"> String</label>
+      <label class="option"><input type="radio" name="q4"> char</label>
+      <label class="option"><input type="radio" name="q4"> float</label>
+    </div>
+
+    <div class="question">
+      <p>5. أي العبارة صحيحة؟</p>
+      <label class="option"><input type="radio" name="q5"> class يمكنه إنشاء object</label>
+      <label class="option"><input type="radio" name="q5"> object هو قالب للكود</label>
+      <label class="option"><input type="radio" name="q5"> method هو متغير ثابت</label>
+      <label class="option"><input type="radio" name="q5"> main هو كائن</label>
+    </div>
+
+    <div class="question">
+      <p>6. ماذا تعني كلمة static؟</p>
+      <label class="option"><input type="radio" name="q6"> متغير أو دالة مشتركة لكل الكائنات</label>
+      <label class="option"><input type="radio" name="q6"> متغير محلي</label>
+      <label class="option"><input type="radio" name="q6"> متغير غير ثابت</label>
+      <label class="option"><input type="radio" name="q6"> خطأ برمجي</label>
+    </div>
+
+    <div class="question">
+      <p>7. ما هو Constructor؟</p>
+      <label class="option"><input type="radio" name="q7"> دالة لإنشاء الكائن</label>
+      <label class="option"><input type="radio" name="q7"> متغير ثابت</label>
+      <label class="option"><input type="radio" name="q7"> نوع بيانات</label>
+      <label class="option"><input type="radio" name="q7"> مكتبة خارجية</label>
+    </div>
+
+    <div class="question">
+      <p>8. ما ناتج الكود؟<br>int x=5; x+=2;</p>
+      <label class="option"><input type="radio" name="q8"> 5</label>
+      <label class="option"><input type="radio" name="q8"> 2</label>
+      <label class="option"><input type="radio" name="q8"> 7</label>
+      <label class="option"><input type="radio" name="q8"> 10</label>
+    </div>
+
+    <div class="question">
+      <p>9. ما نوع المصفوفة في Java؟</p>
+      <label class="option"><input type="radio" name="q9"> []</label>
+      <label class="option"><input type="radio" name="q9"> ()</label>
+      <label class="option"><input type="radio" name="q9"> {} </label>
+      <label class="option"><input type="radio" name="q9"> <> </label>
+    </div>
+
+    <div class="question">
+      <p>10. ما وظيفة return داخل دالة؟</p>
+      <label class="option"><input type="radio" name="q10"> إنهاء البرنامج</label>
+      <label class="option"><input type="radio" name="q10"> إعادة قيمة</label>
+      <label class="option"><input type="radio" name="q10"> إنشاء متغير</label>
+      <label class="option"><input type="radio" name="q10"> طباعة نص</label>
+    </div>
+
+    <button type="button" onclick="finishExam()">إرسال</button>
+
+
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

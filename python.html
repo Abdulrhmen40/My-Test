@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <title>اختبار Python</title>
+  <link rel="stylesheet" href="exam.css">
+</head>
+<body onload="setupExam('cpp')">
+
+<div class="container">
+  <h1>اختبار Python للمبتدئين</h1>
+  <p class="subtitle">10 أسئلة اختيار من متعدد</p>
+
+  <form>
+
+    <div class="question">
+      <p>1. ماذا تفعل الدالة print()؟</p>
+      <label class="option"><input type="radio" name="q1"> تطبع على الشاشة</label>
+      <label class="option"><input type="radio" name="q1"> تخزن البيانات</label>
+      <label class="option"><input type="radio" name="q1"> تحذف ملف</label>
+      <label class="option"><input type="radio" name="q1"> تنشئ دالة</label>
+    </div>
+
+    <div class="question">
+      <p>2. ما نوع البيانات في 10.5 ؟</p>
+      <label class="option"><input type="radio" name="q2"> int</label>
+      <label class="option"><input type="radio" name="q2"> float</label>
+      <label class="option"><input type="radio" name="q2"> str</label>
+      <label class="option"><input type="radio" name="q2"> bool</label>
+    </div>
+
+    <div class="question">
+      <p>3. أكمل الكود لطباعة Hello:</p>
+      <label class="option"><input type="radio" name="q3"> print("Hello")</label>
+      <label class="option"><input type="radio" name="q3"> echo("Hello")</label>
+      <label class="option"><input type="radio" name="q3"> System.out.print("Hello")</label>
+      <label class="option"><input type="radio" name="q3"> console.log("Hello")</label>
+    </div>
+
+    <div class="question">
+      <p>4. كيف نعرف متغير؟</p>
+      <label class="option"><input type="radio" name="q4"> x == 5</label>
+      <label class="option"><input type="radio" name="q4"> x = 5</label>
+      <label class="option"><input type="radio" name="q4"> var x = 5</label>
+      <label class="option"><input type="radio" name="q4"> let x = 5</label>
+    </div>
+
+    <div class="question">
+      <p>5. ماذا تفعل len() ؟</p>
+      <label class="option"><input type="radio" name="q5"> تعيد طول قائمة أو نص</label>
+      <label class="option"><input type="radio" name="q5"> تطبع النص</label>
+      <label class="option"><input type="radio" name="q5"> تحذف عنصر</label>
+      <label class="option"><input type="radio" name="q5"> تضيف عنصر</label>
+    </div>
+
+    <div class="question">
+      <p>6. كيف نكتب حلقة for تعد من 1 إلى 5؟</p>
+      <label class="option"><input type="radio" name="q6"> for i in range(1,6):</label>
+      <label class="option"><input type="radio" name="q6"> for i=1;i<=5;i++:</label>
+      <label class="option"><input type="radio" name="q6"> for i=1 to 5:</label>
+      <label class="option"><input type="radio" name="q6"> loop(1,5)</label>
+    </div>
+
+    <div class="question">
+      <p>7. ما الفرق بين list و tuple؟</p>
+      <label class="option"><input type="radio" name="q7"> list قابلة للتغيير، tuple ثابتة</label>
+      <label class="option"><input type="radio" name="q7"> list ثابتة، tuple قابلة للتغيير</label>
+      <label class="option"><input type="radio" name="q7"> كلاهما ثابت</label>
+      <label class="option"><input type="radio" name="q7"> كلاهما قابل للتغيير</label>
+    </div>
+
+    <div class="question">
+      <p>8. اكتب دالة ترجع قيمة x:</p>
+      <label class="option"><input type="radio" name="q8"> def f(): return x</label>
+      <label class="option"><input type="radio" name="q8"> def f(x): print(x)</label>
+      <label class="option"><input type="radio" name="q8"> function f(): return x</label>
+      <label class="option"><input type="radio" name="q8"> def f(): print(x)</label>
+    </div>
+
+    <div class="question">
+      <p>9. ماذا يحدث في الكود x=3; x+=2 ؟</p>
+      <label class="option"><input type="radio" name="q9"> x=2</label>
+      <label class="option"><input type="radio" name="q9"> x=3</label>
+      <label class="option"><input type="radio" name="q9"> x=5</label>
+      <label class="option"><input type="radio" name="q9"> خطأ</label>
+    </div>
+
+    <div class="question">
+      <p>10. كيف نطبع عنصر من قائمة nums؟ nums=[1,2,3]</p>
+      <label class="option"><input type="radio" name="q10"> print(nums[0])</label>
+      <label class="option"><input type="radio" name="q10"> print(nums(0))</label>
+      <label class="option"><input type="radio" name="q10"> print(nums{0})</label>
+      <label class="option"><input type="radio" name="q10"> print(nums->0)</label>
+    </div>
+
+    <button type="button" onclick="finishExam()">إرسال</button>
+
+
+  </form>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
